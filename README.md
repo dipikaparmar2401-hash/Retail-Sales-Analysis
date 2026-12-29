@@ -79,8 +79,8 @@ The workflow follows a standard data analytics pipeline: **Load → Clean → Ex
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/nithyanandham0004/retail-sales-analysis.git
-   cd retail-sales-analysis
+   git clone https://github.com/dipikaparmar2401-hash/Retail-Sales-Analysis.git
+cd Retail-Sales-Analysis
    ```
 
 2. Install dependencies:
